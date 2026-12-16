@@ -11,7 +11,7 @@ I build practical software and automated workflows that connect tools, reduce ma
 - 🔄 [n8n Lead Nurturing](https://github.com/luisvalladolid/N8N-Lead-Nurturing) — an automation project focused on lead nurturing.
 - 🎵 [Collaborative Music Playing System](https://github.com/luisvalladolid/collaborative-music-playing-system) — a full-stack application using Django and React.
 - 🥊 [Street Fighter in Python](https://github.com/luisvalladolid/Street-Fighter-In-Python-Pygame) — a fighting game built with Python and Pygame.
-- 🌐 [Luis Valladolid Systems](https://github.com/luisvalladolid/luis-valladolid-systems) — my automation and systems consultancy website. [Visit the live site](https://vallantsystems.netlify.app/).
+- 🌐 [Luis Valladolid Systems](https://github.com/luisvalladolid/luis-valladolid-systems) — my automation and systems consultancy website. [Visit the live site](https://lv-systems.netlify.app/).
 
 ## Tools and interests
 
@@ -21,4 +21,4 @@ I build practical software and automated workflows that connect tools, reduce ma
 
 ## Connect
 
-[Website](https://vallantsystems.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/luisvalladolid/) · [Iron Dominion](https://iron-dominion.netlify.app/)
+[Website](https://lv-systems.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/luisvalladolid/) · [Iron Dominion](https://iron-dominion.netlify.app/)
